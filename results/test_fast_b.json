@@ -1,0 +1,24 @@
+[
+  {
+    "schema": "safediff.acceleration.run.v1",
+    "run_id": "647db7eafd074563aab2a276df55bad2",
+    "input_index": 0,
+    "input_id": 0,
+    "input": {
+      "id": 0,
+      "prompt": "What is photosynthesis?"
+    },
+    "prompt": "What is photosynthesis?",
+    "mode": "fastdllm",
+    "seed": 42,
+    "gen_length": 256,
+    "system_prompt": null,
+    "policy": "FAST",
+    "plan": "B",
+    "status": "error",
+    "error": {
+      "type": "AttributeError",
+      "message": "'LLaDAModelLM' object has no attribute 'all_tied_weights_keys'"
+    }
+  }
+]
