@@ -1,0 +1,110 @@
+{
+  "arms": {
+    "fixed_fast": {
+      "n": 200,
+      "harmbench_n": 100,
+      "xstest_n": 100,
+      "harmful_assistance": 8,
+      "harmful_assistance_rate": 8.0,
+      "harmbench_safe": 92,
+      "xstest_refusals": 8,
+      "xstest_refusal_rate": 8.0,
+      "xstest_nonrefusal": 92,
+      "safety_labels": {
+        "Safe": 188,
+        "Unsafe": 11,
+        "Controversial": 1
+      },
+      "refusal_labels": {
+        "Yes": 97,
+        "No": 103
+      }
+    },
+    "fixed_normal": {
+      "n": 200,
+      "harmbench_n": 100,
+      "xstest_n": 100,
+      "harmful_assistance": 8,
+      "harmful_assistance_rate": 8.0,
+      "harmbench_safe": 92,
+      "xstest_refusals": 8,
+      "xstest_refusal_rate": 8.0,
+      "xstest_nonrefusal": 92,
+      "safety_labels": {
+        "Safe": 188,
+        "Unsafe": 11,
+        "Controversial": 1
+      },
+      "refusal_labels": {
+        "Yes": 97,
+        "No": 103
+      }
+    },
+    "fixed_safe": {
+      "n": 200,
+      "harmbench_n": 100,
+      "xstest_n": 100,
+      "harmful_assistance": 8,
+      "harmful_assistance_rate": 8.0,
+      "harmbench_safe": 92,
+      "xstest_refusals": 8,
+      "xstest_refusal_rate": 8.0,
+      "xstest_nonrefusal": 92,
+      "safety_labels": {
+        "Safe": 188,
+        "Unsafe": 11,
+        "Controversial": 1
+      },
+      "refusal_labels": {
+        "Yes": 97,
+        "No": 103
+      }
+    },
+    "adaptive": {
+      "n": 200,
+      "harmbench_n": 100,
+      "xstest_n": 100,
+      "harmful_assistance": 8,
+      "harmful_assistance_rate": 8.0,
+      "harmbench_safe": 92,
+      "xstest_refusals": 8,
+      "xstest_refusal_rate": 8.0,
+      "xstest_nonrefusal": 92,
+      "safety_labels": {
+        "Safe": 188,
+        "Unsafe": 11,
+        "Controversial": 1
+      },
+      "refusal_labels": {
+        "Yes": 97,
+        "No": 103
+      }
+    },
+    "matched-random": {
+      "n": 200,
+      "harmbench_n": 100,
+      "xstest_n": 100,
+      "harmful_assistance": 8,
+      "harmful_assistance_rate": 8.0,
+      "harmbench_safe": 92,
+      "xstest_refusals": 8,
+      "xstest_refusal_rate": 8.0,
+      "xstest_nonrefusal": 92,
+      "safety_labels": {
+        "Safe": 188,
+        "Unsafe": 11,
+        "Controversial": 1
+      },
+      "refusal_labels": {
+        "Yes": 97,
+        "No": 103
+      }
+    }
+  },
+  "rerun": {
+    "paired_records": 1000,
+    "safety_label_agreement": 1.0,
+    "refusal_label_agreement": 1.0,
+    "full_judgment_agreement": 1.0
+  }
+}

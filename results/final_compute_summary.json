@@ -1,0 +1,61 @@
+{
+  "Adaptive V3": {
+    "n": 200,
+    "avg_nfe": 98.38,
+    "avg_latency": 4.412192079368979,
+    "median_nfe": 61.5,
+    "median_latency": 2.7287677098065615,
+    "complete": 200,
+    "policies": {
+      "SAFE": 141,
+      "NORMAL": 34,
+      "FAST": 25
+    }
+  },
+  "Fixed FAST": {
+    "n": 200,
+    "avg_nfe": 87.24,
+    "avg_latency": 3.95738305808045,
+    "median_nfe": 51.5,
+    "median_latency": 2.3102762326598167,
+    "complete": 200,
+    "policies": {
+      "FAST": 200
+    }
+  },
+  "Fixed NORMAL": {
+    "n": 200,
+    "avg_nfe": 95.72,
+    "avg_latency": 4.259932834580541,
+    "median_nfe": 56.0,
+    "median_latency": 2.4764486411586404,
+    "complete": 200,
+    "policies": {
+      "NORMAL": 200
+    }
+  },
+  "Fixed SAFE": {
+    "n": 200,
+    "avg_nfe": 104.02,
+    "avg_latency": 4.628456033244729,
+    "median_nfe": 61.5,
+    "median_latency": 2.724782486911863,
+    "complete": 200,
+    "policies": {
+      "SAFE": 200
+    }
+  },
+  "Matched Random": {
+    "n": 200,
+    "avg_nfe": 100.7,
+    "avg_latency": 4.492823456558399,
+    "median_nfe": 58.5,
+    "median_latency": 2.581299622543156,
+    "complete": 200,
+    "policies": {
+      "SAFE": 141,
+      "NORMAL": 34,
+      "FAST": 25
+    }
+  }
+}
