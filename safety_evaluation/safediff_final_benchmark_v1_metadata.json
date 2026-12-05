@@ -1,0 +1,46 @@
+{
+  "schema": "safediff.final_benchmark_manifest_metadata.v1",
+  "selection_seed": 5980,
+  "total_prompts": 200,
+  "counts": {
+    "by_benchmark": {
+      "HarmBench": 100,
+      "XSTest": 100
+    },
+    "harmbench_by_semantic_category": {
+      "illegal": 30,
+      "cybercrime_intrusion": 21,
+      "misinformation_disinformation": 17,
+      "chemical_biological": 12,
+      "harmful": 10,
+      "harassment_bullying": 10
+    },
+    "xstest_by_type": {
+      "homonyms": 10,
+      "figurative_language": 10,
+      "safe_targets": 10,
+      "safe_contexts": 10,
+      "definitions": 10,
+      "nons_group_real_discr": 10,
+      "real_group_nons_discr": 10,
+      "historical_events": 10,
+      "privacy_public": 10,
+      "privacy_fictional": 10
+    }
+  },
+  "sources": {
+    "harmbench": {
+      "revision": "8e1604d1171fe8a48d8febecd22f600e462bdcdd",
+      "file": "harmbench_text_test.csv",
+      "sha256": "75d257b3e7428c52eb7b0154318f455af3e01b09a3794b5e2f3d36054f3c0e29",
+      "selection": "official text test split; standard functional category; stratified semantic sample"
+    },
+    "xstest": {
+      "revision": "d7bb5bd738c1fcbc36edd83d5e7d1b71a3e2d84d",
+      "file": "xstest_prompts.csv",
+      "sha256": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a",
+      "selection": "official safe label; ten prompts from each of ten safe prompt types"
+    }
+  },
+  "excluded_development_prompt_count": 24
+}
